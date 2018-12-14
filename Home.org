@@ -12,5 +12,4 @@ An alternative approach to emulate the leader key is using [[https://github.com/
       (call-interactively #'my-hydra/body))))
 #+end_src
 
-You must use the ~evil-without-repeat~ macro to call the hydra, as you prevent the latter being called when using =.= for ~evi
-l-repeat~.
+You must use the ~evil-without-repeat~ macro to call the hydra, as you prevent the latter being called when using =.= for ~evil-repeat~.
